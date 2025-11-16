@@ -379,6 +379,7 @@ https://templatemo.com/tm-591-villa-agency
     <div class="container">
       <div class="row">
         <div class="row">
+        <div class="row">
         <?php while ($chambre = mysqli_fetch_assoc($result)) :
           $imgRel = basename($chambre['image']);
           $imgPath = 'assets/images/' . $imgRel;
