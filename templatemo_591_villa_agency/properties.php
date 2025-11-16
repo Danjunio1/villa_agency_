@@ -99,7 +99,7 @@ $result = mysqli_query($conn, $sql);
       <li><a href="#!" data-filter=".rac">Penthouse</a></li>
     </ul>
     <div class="row properties-box">
-      <?php while ($chambre = mysqli_fetch_assoc($result)):
+    <?php while ($chambre = mysqli_fetch_assoc($result)):
         $imgRel = basename($chambre['image']);
         $imgPath = 'assets/images/' . $imgRel;
       ?>
