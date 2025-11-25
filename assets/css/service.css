@@ -1,0 +1,102 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fafafa;
+}
+
+/* HERO */
+.hero {
+  background: url('../images/service-hero.jpg') center/cover no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 20px;
+  opacity: .9;
+  margin-top: 10px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h2 {
+  font-size: 38px;
+  color: #f15a24;
+  font-weight: 700;
+}
+
+.section-title p {
+  opacity: .8;
+  font-size: 16px;
+}
+
+/* ROW ALTERNÉE */
+.service-block {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 80px;
+}
+
+.service-block:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.service-block img {
+  width: 50%;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,.1);
+}
+
+.service-block .text {
+  width: 50%;
+}
+
+.service-block h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f15a24;
+  margin-bottom: 15px;
+}
+
+.service-block p {
+  font-size: 16px;
+  opacity: .8;
+  line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+  background: #111;
+  color: #eee;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 70px;
+  font-size: 14px;
+}
